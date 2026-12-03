@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DZ10/DZ10.csproj" />
+  <Project Path="Project/Project.csproj" />
+  <Project Path="TumakovLab2/TumakovLab2.csproj" />
+</Solution>
